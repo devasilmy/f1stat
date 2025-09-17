@@ -1,0 +1,22 @@
+{
+  "name": "f1stat",
+  "version": "1.0.0",
+  "description": "tool to determine optimal lap path using test data",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devasilmy/f1stat.git"
+  },
+  "keywords": [
+    "f1"
+  ],
+  "author": "devasilmy",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devasilmy/f1stat/issues"
+  },
+  "homepage": "https://github.com/devasilmy/f1stat#readme"
+}
